@@ -36,7 +36,7 @@
 
 I enjoy working across the full stack: from backend architecture and model integration to clean, intuitive frontend experiences.
 
-Currently seeking SWE and PM roles for Summer 2026.
+Currently seeking roles for Summer 2026.
 
 ---
 
